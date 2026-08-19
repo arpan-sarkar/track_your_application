@@ -534,7 +534,10 @@ h1 .text{
 .mini-chart i:nth-child(7) {
   height: 100%;
 }
-
+.secondary-btn a{
+  color: black;
+  text-decoration: none;
+}
 
 /* ================= FEATURES ================= */
 
@@ -888,5 +891,187 @@ footer {
 
   .floating-card {
     right: 0;
+  }
+}
+
+
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6%;
+  position: relative;
+  z-index: 1000;
+  background: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Desktop Links */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+.get-started {
+  background: #2563eb;
+  color: white !important;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+
+/* =========================
+   HAMBURGER
+========================= */
+
+.hamburger {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+
+  padding: 0;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #222;
+  border-radius: 5px;
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.2s ease,
+    width 0.3s ease;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    height: 65px;
+    padding: 0 5%;
+  }
+
+  /* Show hamburger */
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* Mobile menu */
+
+  .nav-links {
+    position: absolute;
+
+    top: 65px;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 0;
+
+    background: white;
+
+    padding: 0;
+
+    max-height: 0;
+    overflow: hidden;
+
+    opacity: 0;
+
+    transform: translateY(-10px);
+
+    transition:
+      max-height 0.4s ease,
+      opacity 0.3s ease,
+      transform 0.3s ease,
+      padding 0.3s ease;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  /* Open menu */
+
+  .nav-links.active {
+    max-height: 450px;
+    padding: 15px 0;
+
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .nav-links a {
+    width: 100%;
+    text-align: center;
+
+    padding: 14px 0;
+
+    font-size: 16px;
+  }
+
+  .get-started {
+    width: auto !important;
+    margin-top: 8px;
+    padding: 10px 25px !important;
+  }
+
+
+  /* =========================
+     HAMBURGER → X
+  ========================= */
+
+  .hamburger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+    width: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
   }
 }
