@@ -17,7 +17,7 @@ function Navbar() {
         <a href="#how-it-works" onClick={() => setMenuOpen(false)}>How It Works</a>
         <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
         <a href="./login" onClick={() => setMenuOpen(false)}>Login</a>
-        <a href="#signup" className="get-started" onClick={() => setMenuOpen(false)}>
+        <a href="./signup" className="get-started" onClick={() => setMenuOpen(false)}>
           Get Started
         </a>
       </div>

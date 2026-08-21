@@ -1,0 +1,420 @@
+.signup-page {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+
+  background: #ffffff;
+}
+
+
+/* ================= LEFT ================= */
+
+.signup-left {
+  width: 48%;
+
+  min-height: 100vh;
+
+  padding: 45px 7%;
+
+  background: #36aef0;
+
+  position: relative;
+
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-brand img {
+  width: 84px;
+  height: auto;
+}
+
+.signup-content {
+  max-width: 520px;
+
+  margin: auto 0;
+}
+
+.signup-content h1 {
+  font-size: clamp(42px, 5vw, 64px);
+
+  line-height: 1.05;
+
+  letter-spacing: -2px;
+
+  color: white;
+}
+
+.signup-content h1 span {
+  color: #003b61;
+}
+
+.signup-content > p {
+  margin-top: 25px;
+
+  max-width: 460px;
+
+  color: rgba(255, 255, 255, 0.9);
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+.signup-points {
+  margin-top: 35px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 17px;
+}
+
+.signup-points div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  color: white;
+
+  font-size: 14px;
+}
+
+.signup-points span {
+  width: 27px;
+  height: 27px;
+
+  border-radius: 50%;
+
+  background: white;
+
+  color: #199bea;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+}
+
+
+/* Decorative circle */
+
+.signup-left::after {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  border-radius: 50%;
+
+  right: -130px;
+  bottom: -130px;
+
+  background: linear-gradient(
+    135deg,
+    #7627a5,
+    #e8a43d
+  );
+}
+
+
+/* ================= RIGHT ================= */
+
+.signup-right {
+  width: 52%;
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+}
+
+
+/* ================= CARD ================= */
+
+.signup-card {
+  width: 100%;
+  max-width: 460px;
+
+  padding: 40px;
+
+  background: white;
+
+  border: 1px solid #e7edf2;
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Heading */
+
+.form-heading {
+  margin-bottom: 30px;
+}
+
+.form-heading h2 {
+  font-size: 30px;
+
+  color: #101828;
+
+  margin-bottom: 8px;
+}
+
+.form-heading p {
+  color: #667085;
+
+  font-size: 13px;
+}
+
+.form-heading a {
+  color: #199bea;
+
+  text-decoration: none;
+
+  font-weight: 600;
+}
+
+
+/* ================= FORM ================= */
+
+.form-group {
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #344054;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+
+  height: 48px;
+
+  padding: 0 15px;
+
+  border: 1px solid #d0d5dd;
+
+  border-radius: 9px;
+
+  outline: none;
+
+  font-size: 14px;
+
+  transition: 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #199bea;
+
+  box-shadow: 0 0 0 3px rgba(25, 155, 234, 0.1);
+}
+
+
+/* ================= TERMS ================= */
+
+.terms {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 9px;
+
+  margin: 18px 0;
+}
+
+.terms input {
+  margin-top: 3px;
+
+  accent-color: #199bea;
+}
+
+.terms p {
+  color: #667085;
+
+  font-size: 11px;
+
+  line-height: 1.5;
+}
+
+
+/* ================= CREATE BUTTON ================= */
+
+.create-account {
+  width: 100%;
+
+  height: 50px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background: #199bea;
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+  box-shadow:
+    0 8px 20px rgba(25, 155, 234, 0.25);
+}
+
+.create-account:hover {
+  background: #118bd5;
+
+  transform: translateY(-1px);
+}
+
+
+/* ================= OR ================= */
+
+.or {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin: 25px 0;
+
+  color: #98a2b3;
+
+  font-size: 10px;
+}
+
+.or::before,
+.or::after {
+  content: "";
+
+  height: 1px;
+
+  flex: 1;
+
+  background: #eaecf0;
+}
+
+
+/* ================= GOOGLE ================= */
+
+.google-btn {
+  width: 100%;
+
+  height: 48px;
+
+  border: 1px solid #d0d5dd;
+
+  border-radius: 9px;
+
+  background: white;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  color: #344054;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.google-btn span {
+  font-size: 18px;
+
+  font-weight: 700;
+
+  color: #4285f4;
+}
+.google-btn img{
+    width: 15px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 850px) {
+
+  .signup-page {
+    flex-direction: column;
+  }
+
+  .signup-left {
+    width: 100%;
+    min-height: 320px;
+
+    padding: 30px 7%;
+  }
+
+  .signup-content {
+    margin-top: 50px;
+  }
+
+  .signup-content h1 {
+    font-size: 40px;
+  }
+
+  .signup-content > p,
+  .signup-points {
+    display: none;
+  }
+
+  .signup-right {
+    width: 100%;
+    min-height: auto;
+
+    padding: 40px 20px;
+  }
+}
+
+
+@media (max-width: 500px) {
+
+  .signup-card {
+    padding: 28px 22px;
+  }
+
+  .signup-left {
+    min-height: 270px;
+  }
+
+  .signup-content {
+    margin-top: 40px;
+  }
+
+  .signup-content h1 {
+    font-size: 34px;
+  }
+}

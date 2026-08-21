@@ -31,7 +31,7 @@ function Home() {
 
           <div className="hero-buttons">
             <button className="primary-btn">
-              Start Tracking →
+              <a href="./login" onClick={() => setMenuOpen(false)}>Start Tracking →</a>
             </button>
 
             <button className="secondary-btn">
@@ -280,7 +280,7 @@ function Home() {
           </p>
 
           <button>
-            Create Your Free Account →
+            <a href="./Signup">Create Your Free Account →</a>
           </button>
         </div>
 

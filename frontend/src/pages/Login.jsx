@@ -167,7 +167,7 @@ function Login() {
           {/* Google */}
 
           <button className="google-button">
-            <span>G</span>
+            <span><img src="/google_logo.png" alt="" /></span>
             Continue with Google
           </button>
 
