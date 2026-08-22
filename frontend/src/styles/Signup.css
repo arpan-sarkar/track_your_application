@@ -17,7 +17,11 @@
 
   padding: 45px 7%;
 
-  background: #36aef0;
+  background: linear-gradient(
+    145deg,
+    #3975e4,
+    #58a1e7
+  );
 
   position: relative;
 
